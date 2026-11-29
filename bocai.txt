@@ -1,5 +1,5 @@
 # Danh muc bo cai KTV QVC (QVC_CaiDat.exe). Sinh boi phat_hanh_bocai.py, KY ed25519. Khong sua tay.
-phien 13
+phien 14
 nguon https://qvc.ddns.net/vip/bocai.txt
 nguon https://game.maytinhquocviet.com/bocai.txt
 nguon https://maytinhquocviet.com/game/bocai.txt
@@ -13,7 +13,7 @@ bao_cao https://qvc.ddns.net/vip/bao_cao.php
 bao_cao http://qvc.ddns.net/vip/bao_cao.php
 dang_ky https://qvc.ddns.net/vip
 dang_ky http://qvc.ddns.net/vip
-bocai 1 0cc1778667d709dea51632cdd5a08c82b5d108a591683f5019e05c93aaf3f019 5300736
+bocai 1 e98f46a3d6908433a15e3e504c5cefa6e5f19e30a27f258fa83846370eec5d21 5303296
 tep cai_qvc.ps1 10240 99999 all 3 0120b6f3378264e596411b24815704d0976fc5ee8107e3dde5ef29034c45aa15 19366
 tep upgameqvc.exe 10240 99999 x64 94 918ce6134d7ffbd4c73d91834ddffa8928e00f48a3a9a895e7342a8ad35fcf01 10193920
 tep upgameqvc.exe 10240 99999 x86 94 97c69add58416c32cc87f71062305fe14ad463c5b3d3f2337d9db686ac65a2e7 9856512
