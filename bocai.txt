@@ -1,0 +1,24 @@
+# Danh muc bo cai KTV QVC (QVC_CaiDat.exe). Sinh boi phat_hanh_bocai.py, KY ed25519. Khong sua tay.
+phien 10
+nguon https://qvc.ddns.net/vip/bocai.txt
+nguon https://game.maytinhquocviet.com/bocai.txt
+nguon https://maytinhquocviet.com/game/bocai.txt
+nguon https://raw.githubusercontent.com/taind6546/qvc-bocai/main/bocai.txt
+nguon http://qvc.ddns.net/vip/bocai.txt
+xac_thuc https://game.maytinhquocviet.com/bocai_xac_thuc.php
+xac_thuc https://maytinhquocviet.com/game/bocai_xac_thuc.php
+kho https://qvc.ddns.net/bocai
+kho http://qvc.ddns.net/bocai
+bao_cao https://qvc.ddns.net/vip/bao_cao.php
+bao_cao http://qvc.ddns.net/vip/bao_cao.php
+dang_ky https://qvc.ddns.net/vip
+dang_ky http://qvc.ddns.net/vip
+bocai 1 e301b59f4c8885561d4341c9c1147afb5e1c3bd34e4cc894f8312455806887b9 5299200
+tep cai_qvc.ps1 10240 99999 all 1 efd74838aa0707808fe25683713b197a061f6eda77b585cdf8461b71efa442f8 18368
+tep upgameqvc.exe 10240 99999 x64 94 918ce6134d7ffbd4c73d91834ddffa8928e00f48a3a9a895e7342a8ad35fcf01 10193920
+tep upgameqvc.exe 10240 99999 x86 94 97c69add58416c32cc87f71062305fe14ad463c5b3d3f2337d9db686ac65a2e7 9856512
+tep qvcroom.exe 10240 99999 all 0.3.2 69a9c56bae1d9635a923dac2dbcc6a8846d5048f11849e3e72b6594b1db0335e 2814976
+tep qvclink.exe 10240 99999 all 0.5.35 3889e7faeaa50c3790ba5d44b352403493c1f1809631d9a8ce5f2815593acade 104024064
+tep qvclink.exe 7600 9600 all 0.5.46 a9effad1d508035afbeb5fc881a1ed70040e2656f4f09dac13e9ae195f2ca7b4 108849152
+chi_bao 0 7599 Windows XP / Server 2003 chua co ban cai moi, giu client cu va bao quan ly
+chi_bao 9601 10239 Windows ban thu nghiem (build 9601-10239) chua co ban cai
